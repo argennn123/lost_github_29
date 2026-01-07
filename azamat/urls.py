@@ -1,4 +1,2 @@
-def labsdcjvsjdcvaosjvac('zdva4adfvcos'
-                         'dofc vs'
-                         'dozfx '
-                         'sz')
+for i in range(1, 6):
+    print(i)
